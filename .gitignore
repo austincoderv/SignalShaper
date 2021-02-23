@@ -1,0 +1,8 @@
+# Workspace clutter we never want committed
+.DS_Store
+*.log
+node_modules/
+build/
+dist/
+.env
+AGENTS.md
