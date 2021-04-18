@@ -1,0 +1,14 @@
+{
+  "name": "Beacon Drift",
+  "description": "Testing a score that emphasizes momentum keeps range awareness.",
+  "cadence": "nightly",
+  "channel_weights": {
+    "momentum": 0.63,
+    "volume": 0.22,
+    "range": 0.15
+  },
+  "active_filters": [
+    "volume spike",
+    "range contraction"
+  ]
+}
